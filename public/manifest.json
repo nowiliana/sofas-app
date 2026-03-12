@@ -1,0 +1,9 @@
+{
+  "name": "SOFAS — Guerilla Elementary School",
+  "short_name": "SOFAS",
+  "description": "Secure Offline-First Attendance System",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#14532d",
+  "background_color": "#f0fdf4"
+}
